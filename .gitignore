@@ -1,0 +1,50 @@
+.DS_Store
+node_modules/
+.claude/worktrees/
+.claude/settings.local.json
+*.wav
+.env
+.env.*
+# 内容流水线产物（7.5G，可重建；音频在 R2）
+content/build/
+content/_local_r2/
+
+# App 生成物
+app/dist/
+app/.wrangler/
+app/ios/
+app/android/
+app/android-release/
+app/src/content/lessons/
+app/src/content/index.ts
+
+# B站视频：成片可随时重出，登录信息不进仓库
+video/out/
+video/cookies.json
+video/narration/
+video/.upload.lock
+video/long/
+
+# 轻架构（90% 纯 Vite 静态内核 + 10% 双端轻壳 + Worker）生成物
+web/dist/
+# 课程同步产物不进 git（JOSHUA 2026-12-13）：本机 npm run content:publish 传 R2，云端构建 npm run content:fetch 按 web/content-pack.json 下载校验
+web/public/data/
+web/public/assets/
+web/src/content/audioTiming.ts
+worker/.wrangler/
+shells/ios/DurianShell/Web/
+shells/ios/DurianShell.xcodeproj/
+shells/android/.gradle/
+shells/android/build/
+shells/android/app/build/
+shells/android/app/src/main/assets/web/
+shells/ios/.local-signing/
+
+# Python 字节码不入库
+__pycache__/
+*.pyc
+
+# 运行日志不入库
+download.log
+*.log
+!docs/**/*.log

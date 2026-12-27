@@ -1,0 +1,77 @@
+/*
+ * 榴莲英语 · 唯一设计令牌真源（Single Token Source）
+ * 严格遵循《品牌/品牌形象与用色规范.md》与全局风格硬卡：
+ * - 大面积浅色用奶油白（#FFF9E6），不用纯白
+ * - 文字用榴莲棕（#3A2A1A），不用纯黑
+ * - 全站系统字体（iOS SF Pro/苹方、Android Roboto/Noto），不外链字体
+ */
+:root {
+  /* 品牌主色与中性色 */
+  --durian-yellow: #ffd629;
+  --durian-yellow-deep: #e3b90f;
+  --durian-yellow-soft: rgba(255, 214, 41, 0.4);
+  --durian-green: #6baa2e;
+  --durian-green-deep: #4f8420;
+  --durian-green-soft: rgba(107, 170, 46, 0.16);
+  --durian-green-tint: rgba(107, 170, 46, 0.1);
+  --durian-cream: #fff9e6;
+  --durian-cream-deep: #fff1c6;
+  --durian-cream-edge: #f0dca3;
+  --durian-brown: #3a2a1a;
+  --durian-brown-deep: #241a10;
+  --durian-brown-soft: rgba(58, 42, 26, 0.8);
+  --durian-brown-muted: rgba(58, 42, 26, 0.62);
+  --durian-brown-faint: rgba(58, 42, 26, 0.1);
+  --durian-danger: #c63d2f;
+  --durian-danger-soft: rgba(198, 61, 47, 0.12);
+  --durian-overlay: rgba(36, 26, 16, 0.45);
+  --durian-surface-elevated: #fffdf5;
+
+  /* 头像兜底色板（无图身份词用） */
+  --durian-avatar-1: #6baa2e;
+  --durian-avatar-2: #d98b2b;
+  --durian-avatar-3: #4c8dbf;
+  --durian-avatar-4: #b45a8a;
+  --durian-avatar-5: #7a6ac8;
+
+  /* 字体栈 */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Noto Sans CJK SC", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* 字号 */
+  --text-hero: 34px;
+  --text-title: 28px;
+  --text-h2: 22px;
+  --text-sentence: 21px;
+  --text-body: 17px;
+  --text-meta: 15px;
+  --text-small: 13px;
+  --text-xs: 11px;
+
+  /* 间距 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+
+  /* 圆角 */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* 阴影与厚底 */
+  --shadow-card: 0 3px 0 var(--durian-cream-edge);
+  --shadow-float: 0 8px 24px rgba(58, 42, 26, 0.14);
+  --shadow-btn-yellow: 0 4px 0 var(--durian-yellow-deep);
+  --shadow-btn-green: 0 4px 0 var(--durian-green-deep);
+  --shadow-btn-brown: 0 4px 0 var(--durian-brown-deep);
+  --shadow-btn-cream: 0 3px 0 var(--durian-cream-edge);
+
+  /* 布局与原生安全区（原生壳动态覆盖 --durian-safe-top / --durian-safe-bottom） */
+  --content-max-w: 680px;
+  --durian-safe-top: env(safe-area-inset-top, 0px);
+  --durian-safe-bottom: env(safe-area-inset-bottom, 0px);
+}

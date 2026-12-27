@@ -1,0 +1,34 @@
+{
+  "name": "durian-english-web-core",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "dev": "npm run sync && vite --port 5182",
+    "build": "npm run sync && vite build && node scripts/write-pack-manifest.mjs",
+    "preview": "vite preview --port 5182",
+    "typecheck": "tsc --noEmit",
+    "check:style": "node scripts/check-style.mjs",
+    "check:contracts": "node scripts/check-contracts.mjs",
+    "check": "npm run typecheck && npm run check:style && npm run check:contracts",
+    "sync:shells": "node scripts/sync-shells.mjs",
+    "build:cloud": "vite build && node scripts/write-pack-manifest.mjs",
+    "content:publish": "node ../scripts/content-pack.mjs publish",
+    "content:fetch": "node ../scripts/content-pack.mjs fetch",
+    "content:status": "node ../scripts/content-pack.mjs status"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.6.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^4.5.2",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

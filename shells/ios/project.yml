@@ -1,0 +1,51 @@
+name: DurianShell
+options:
+  bundleIdPrefix: com.durianenglish
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: AJ2998VZH6
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "2.0.0"
+    CURRENT_PROJECT_VERSION: "7"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  DurianShell:
+    type: application
+    platform: iOS
+    sources:
+      - path: DurianShell
+        excludes: ["Web/**"]
+      - path: DurianShell/Web
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.durianenglish.app
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: DurianShell/Info.plist
+      properties:
+        CFBundleDisplayName: 榴莲英语
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen:
+          UIColorName: ""
+        UIBackgroundModes:
+          - audio
+        NSMicrophoneUsageDescription: 打开麦克风，才能把你跟读的声音录下来。录音只存在这台手机里，不会上传。
+        CFBundleURLTypes:
+          - CFBundleTypeRole: Editor
+            CFBundleURLSchemes:
+              - durianenglish
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
